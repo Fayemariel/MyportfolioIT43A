@@ -196,3 +196,4 @@ header{animation:slideDown .6s ease both}
   .marquee{overflow-x:auto}
   .reveal{opacity:1;transform:none}
 }
+.avatar img{font-size:1rem;color:var(--bark)}
