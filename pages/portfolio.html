@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio | Faye Mariel N. Dela Sierra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header><div class="container nav">
+  <a class="logo" href="home.html">Faye Dela Sierra</a>
+  <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  <ul id="menu">
+    <li><a class="link" href="home.html">Home</a></li>
+    <li><a class="link active" href="portfolio.html">Portfolio</a></li>
+    <li><a class="link" href="location.html">Location</a></li>
+    <li><a class="link" href="contact.html">Contact</a></li>
+  </ul>
+</div></header>
+
+<main>
+<section><div class="container">
+  <h2>Projects</h2>
+  <p class="lead">My GitHub projects. Click a card to open it in a new tab.</p>
+
+  <div class="filters" role="group" aria-label="Filter projects">
+    <button class="on" data-filter="all">All</button>
+    <button data-filter="web">HTML / CSS</button>
+    <button data-filter="java">Java</button>
+  </div>
+
+  <div class="grid">
+    <article class="card project" data-cat="web">
+      <div class="thumb">🖱️</div><h3>IT24A: Event Driven Programming</h3>
+      <p>Coursework project on event-driven programming.</p>
+      <div><span class="tag">HTML</span></div>
+      <div class="proj-links">
+        <a class="btn small" href="https://fayemariel.github.io/it24a/" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+        <a class="btn ghost small" href="https://github.com/Fayemariel/it24a" target="_blank" rel="noopener noreferrer">Code ↗</a>
+      </div>
+    </article>
+
+    <article class="card project" data-cat="java">
+      <div class="thumb">↩️</div><h3>Document Undo Management</h3>
+      <p>Managing document edits, undo operations, and edit history.</p>
+      <div><span class="tag">Java</span></div>
+      <div class="proj-links">
+        <a class="btn ghost small" href="https://github.com/Fayemariel/DocumentUndoManagement" target="_blank" rel="noopener noreferrer">Code ↗</a>
+      </div>
+    </article>
+
+    <article class="card project" data-cat="web">
+      <div class="thumb">🌿</div><h3>Faye Portfolio</h3>
+      <p>My personal portfolio website, the one you're viewing.</p>
+      <div><span class="tag">CSS</span><span class="tag">HTML</span><span class="tag">JavaScript</span></div>
+      <div class="proj-links">
+        <a class="btn small" href="https://fayemariel.github.io/faye-portfolio/#home" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+        <a class="btn ghost small" href="https://github.com/Fayemariel/faye-portfolio" target="_blank" rel="noopener noreferrer">Code ↗</a>
+      </div>
+    </article>
+
+    <article class="card project" data-cat="web">
+      <div class="thumb">📚</div><h3>Event Driven Programming Lecture</h3>
+      <p>Lecture activities and exercises for event-driven programming.</p>
+      <div><span class="tag">HTML</span></div>
+      <div class="proj-links">
+        <a class="btn small" href="https://fayemariel.github.io/event-driven-programming-lecture/" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+        <a class="btn ghost small" href="https://github.com/Fayemariel/event-driven-programming-lecture" target="_blank" rel="noopener noreferrer">Code ↗</a>
+      </div>
+    </article>
+
+    <article class="card project" data-cat="java">
+      <div class="thumb">☕</div><h3>IT20A Java Project</h3>
+      <p>Course project for IT20A, written in Java.</p>
+      <div><span class="tag">Java</span></div>
+      <div class="proj-links">
+        <a class="btn ghost small" href="https://github.com/Fayemariel/DelasierraIT20A" target="_blank" rel="noopener noreferrer">Code ↗</a>
+      </div>
+    </article>
+
+    <article class="card project" data-cat="web">
+      <div class="thumb">💼</div><h3>My Portfolio IT43A</h3>
+      <p>Portfolio project for IT43A.</p>
+      <div><span class="tag">Portfolio</span></div>
+      <div class="proj-links">
+        <a class="btn ghost small" href="https://github.com/Fayemariel/MyportfolioIT43A" target="_blank" rel="noopener noreferrer">Code ↗</a>
+      </div>
+    </article>
+
+    <article class="card project" data-cat="web">
+      <div class="thumb">🏨</div><h3>IT23A Meridian Website</h3>
+      <p>Website project for IT23A.</p>
+      <div><span class="tag">HTML</span></div>
+      <div class="proj-links">
+        <a class="btn small" href="https://it23ameridianwebsite.vercel.app/" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+        <a class="btn ghost small" href="https://github.com/Fayemariel/IT23AMeridianWebsite" target="_blank" rel="noopener noreferrer">Code ↗</a>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section class="alt"><div class="container">
+  <h2>Achievements</h2>
+  <p class="lead">Milestones I'm proud of.</p>
+  <div class="timeline">
+    <div class="item"><small>2025</small><h3>Dean's Lister</h3><p>Recognized for Academic Excellence for the Semester of 2025.</p></div>
+    <div class="item"><small>2024</small><h3>Certificate in Web Development</h3><p>Completed a course covering HTML, CSS and JavaScript.</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="container"><p>© <span id="year">2026</span> Faye Mariel N. Dela Sierra · <a href="contact.html">Get in touch</a></p></div></footer>
+<script src="../js/script.js"></script>
+</body>
+</html>
